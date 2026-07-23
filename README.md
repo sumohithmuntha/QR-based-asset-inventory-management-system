@@ -108,3 +108,4 @@ on a phone (same network, or deployed) to test tag scanning.
   multiple instances or an ephemeral filesystem.
 - Add pagination to `GET /api/assets` once the fleet grows large.
 # QR-based-asset-inventory-management-system
+# QR-based-asset-inventory-management-system
